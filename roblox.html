@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rocklets Roblox — Raúl Rodriguez</title>
+  <meta name="description" content="Proyecto Rocklets Roblox: diseño y desarrollo de un mundo interactivo 3D en Roblox Studio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* ─── Roblox Internal Page ─── */
+    .roblox-hero {
+      min-height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      padding: calc(var(--nav-h) + 2rem) clamp(1.25rem, 5vw, 3rem) var(--space-lg);
+    }
+
+    .roblox-hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+
+    .roblox-hero-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(0.35);
+    }
+
+    .roblox-hero-content {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      max-width: 700px;
+    }
+
+    .roblox-hero-content h1 {
+      font-size: var(--text-3xl);
+      font-weight: 900;
+      line-height: 1;
+      letter-spacing: -0.04em;
+      margin-bottom: 1rem;
+    }
+
+    .roblox-hero-content p {
+      font-size: var(--text-lg);
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    .roblox-details {
+      padding: var(--space-section) 0;
+    }
+
+    .roblox-details-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      margin-bottom: var(--space-lg);
+    }
+
+    .roblox-detail-card {
+      padding: 2rem;
+      background: var(--bg-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      transition: border-color var(--dur-fast), transform var(--dur-fast) var(--ease);
+    }
+
+    .roblox-detail-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-4px);
+    }
+
+    .roblox-detail-card h3 {
+      font-size: var(--text-base);
+      font-weight: 700;
+      margin-bottom: 0.8rem;
+      color: var(--accent);
+    }
+
+    .roblox-detail-card p {
+      font-size: var(--text-sm);
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    .roblox-gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin-bottom: var(--space-lg);
+    }
+
+    .roblox-gallery-item {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      aspect-ratio: 16/9;
+    }
+
+    .roblox-gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform var(--dur-slow) var(--ease);
+    }
+
+    .roblox-gallery-item:hover img {
+      transform: scale(1.05);
+    }
+
+    .roblox-intro {
+      max-width: 720px;
+      margin-bottom: var(--space-lg);
+    }
+
+    .roblox-intro p {
+      font-size: var(--text-base);
+      color: var(--text-muted);
+      line-height: 1.8;
+      margin-bottom: 1rem;
+    }
+
+    .roblox-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5em;
+      margin-bottom: var(--space-md);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--text-muted);
+      transition: color var(--dur-fast);
+      cursor: none;
+    }
+
+    .roblox-back:hover { color: var(--accent); }
+
+    .roblox-tech-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .roblox-tech-tags .skill-tag {
+      padding: 0.5em 1.1em;
+    }
+
+    @media (max-width: 768px) {
+      .roblox-details-grid { grid-template-columns: 1fr; }
+      .roblox-gallery { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Theme Toggle -->
+  <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+    <span class="toggle-icon">☀</span>
+  </button>
+
+  <!-- Navigation -->
+  <nav class="nav scrolled" id="nav">
+    <a href="index.html" class="nav-logo">RR<span class="accent">.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html#sobre-mi">Sobre mí</a></li>
+      <li><a href="index.html#habilidades">Skills</a></li>
+      <li><a href="index.html#proyectos">Proyectos</a></li>
+      <li><a href="index.html#experiencia">Experiencia</a></li>
+      <li><a href="index.html#contacto" class="nav-cta">Contacto</a></li>
+    </ul>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="index.html#sobre-mi" class="mobile-link">Sobre mí</a></li>
+      <li><a href="index.html#habilidades" class="mobile-link">Skills</a></li>
+      <li><a href="index.html#proyectos" class="mobile-link">Proyectos</a></li>
+      <li><a href="index.html#experiencia" class="mobile-link">Experiencia</a></li>
+      <li><a href="index.html#contacto" class="mobile-link">Contacto</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero -->
+  <section class="roblox-hero">
+    <div class="roblox-hero-bg">
+      <img src="assets/rocklets-roblox-2.png" alt="Rocklets Roblox mundo 3D" />
+    </div>
+    <div class="roblox-hero-content reveal-up">
+      <h1>Rocklets<br /><span class="accent">Roblox</span></h1>
+      <p>Diseño y desarrollo de un mundo interactivo 3D en Roblox Studio para la marca Rocklets.</p>
+    </div>
+  </section>
+
+  <!-- Details -->
+  <section class="roblox-details">
+    <div class="container">
+      <a href="index.html" class="roblox-back">← Volver al portfolio</a>
+
+      <div class="roblox-intro reveal-up">
+        <h2 class="section-title">De cero a <span class="accent">otro país.</span></h2>
+        <p>En 2024 asumí un desafío que no había hecho antes: diseñar un juego completo en Roblox Studio para la marca Rocklets Paraguay. Sin experiencia previa en la plataforma, aprendí Lua, diseñé las mecánicas, definí la dirección visual y construí toda la experiencia desde cero.</p>
+        <p>El resultado superó las expectativas. En 2025, Rocklets Paraguay volvió a utilizar la experiencia para una nueva campaña y, lo que comenzó como un proyecto local, cruzó fronteras: vendimos la experiencia a Rocklets Ecuador.</p>
+      </div>
+
+      <div class="roblox-details-grid reveal-up">
+        <div class="roblox-detail-card">
+          <h3>Concepto</h3>
+          <p>Un mundo temático de Rocklets dentro de Roblox, donde los jugadores pueden explorar escenarios coloridos, recolectar monedas y participar en dinámicas para ganar premios reales.</p>
+        </div>
+        <div class="roblox-detail-card">
+          <h3>Mi Rol</h3>
+          <p>Diseño conceptual y dirección visual del juego: definí cómo debían lucir las estructuras, escenarios y elementos del mundo. Diseño de las mecánicas de juego, composición de obstáculos y programación en Lua con asistencia de IA.</p>
+        </div>
+        <div class="roblox-detail-card">
+          <h3>Mecánicas de Juego</h3>
+          <p>Sistema de recolección de monedas con ranking competitivo. Los jugadores acumulan puntos para ganar premios como PlayStation 5, Nintendo Switch y un año de Rocklets gratis.</p>
+        </div>
+        <div class="roblox-detail-card">
+          <h3>Resultados</h3>
+          <p>Experiencia inmersiva que combina branding, gamificación y diseño 3D para conectar la marca Rocklets con una audiencia joven en la plataforma Roblox.</p>
+        </div>
+      </div>
+
+      <h3 class="section-title reveal-up" style="margin-bottom: 2rem;">Galería</h3>
+
+      <div class="roblox-gallery reveal-up">
+        <div class="roblox-gallery-item">
+          <img src="assets/rocklets-roblox.png" alt="Rocklets Roblox — Vista del juego" />
+        </div>
+        <div class="roblox-gallery-item">
+          <img src="assets/rocklets-roblox-2.png" alt="Rocklets Roblox — Vista panorámica" />
+        </div>
+        <div class="roblox-gallery-item">
+          <img src="assets/rocklets-roblox-3.png" alt="Rocklets Roblox — Captura 3" />
+        </div>
+        <div class="roblox-gallery-item">
+          <img src="assets/rocklets-roblox-4.png" alt="Rocklets Roblox — Captura 4" />
+        </div>
+        <div class="roblox-gallery-item">
+          <img src="assets/rocklets-roblox-5.png" alt="Rocklets Roblox — Captura 5" />
+        </div>
+        <div class="roblox-gallery-item">
+          <img src="assets/rocklets-roblox-6.png" alt="Rocklets Roblox — Captura 6" />
+        </div>
+        <div class="roblox-gallery-item">
+          <img src="assets/rocklets-roblox-7.png" alt="Rocklets Roblox — Captura 7" />
+        </div>
+      </div>
+
+      <div class="roblox-tech-tags reveal-up">
+        <span class="skill-tag featured">Roblox Studio</span>
+        <span class="skill-tag featured">Lua</span>
+        <span class="skill-tag">Game Design</span>
+        <span class="skill-tag">Dirección Visual</span>
+        <span class="skill-tag">Diseño de Mecánicas</span>
+        <span class="skill-tag">Branding</span>
+      </div>
+
+      <div style="margin-top: var(--space-lg); text-align: center;" class="reveal-up">
+        <a href="index.html#proyectos" class="btn-primary">← Ver todos los proyectos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-logo">Raúl Rodriguez<span class="accent">.</span></span>
+        <span class="footer-copy">© 2026 · Diseñado & desarrollado por Raúl Rodriguez</span>
+        <a href="index.html" class="footer-top" aria-label="Volver al inicio">↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

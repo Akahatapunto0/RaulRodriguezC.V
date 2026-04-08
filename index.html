@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raúl Rodriguez — Diseñador Digital</title>
+  <meta name="description" content="Portfolio de Raúl Rodriguez, diseñador digital con 17 años de experiencia en diseño web, 3D, realidad virtual y edición de video." />
+  <meta name="keywords" content="diseñador gráfico, diseño web, 3D, realidad virtual, After Effects, Figma, Blender" />
+  <meta name="author" content="Raúl Rodriguez" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Raúl Rodriguez — Diseñador Digital" />
+  <meta property="og:description" content="17 años creando experiencias digitales: web, 3D, VR y video." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/og-image.jpg" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Theme Toggle -->
+  <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+    <span class="toggle-icon">☀</span>
+  </button>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <a href="#inicio" class="nav-logo">RR<span class="accent">.</span></a>
+    <ul class="nav-links">
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#habilidades">Skills</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#experiencia">Experiencia</a></li>
+      <li><a href="#contacto" class="nav-cta">Contacto</a></li>
+    </ul>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#sobre-mi" class="mobile-link">Sobre mí</a></li>
+      <li><a href="#habilidades" class="mobile-link">Skills</a></li>
+      <li><a href="#proyectos" class="mobile-link">Proyectos</a></li>
+      <li><a href="#experiencia" class="mobile-link">Experiencia</a></li>
+      <li><a href="#contacto" class="mobile-link">Contacto</a></li>
+    </ul>
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- HERO -->
+  <!-- ═══════════════════════════════════════ -->
+  <section id="inicio" class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-up">Diseñador Digital · Paraguay</p>
+      <h1 class="hero-name reveal-up">
+        Raúl<br />
+        <span class="accent">Rodriguez</span>
+      </h1>
+      <p class="hero-tagline reveal-up">
+        19 años transformando ideas<br />en experiencias digitales.
+      </p>
+      <div class="hero-actions reveal-up">
+        <a href="#proyectos" class="btn-primary">Ver mi trabajo</a>
+        <a href="#contacto" class="btn-ghost">Hablemos</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-stats reveal-up">
+      <div class="stat">
+        <span class="stat-number">19</span>
+        <span class="stat-label">Años de experiencia</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number">6+</span>
+        <span class="stat-label">Disciplinas</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number">∞</span>
+        <span class="stat-label">Proyectos creativos</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- SOBRE MÍ -->
+  <!-- ═══════════════════════════════════════ -->
+  <section id="sobre-mi" class="about section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-col reveal-left">
+          <div class="about-photo">
+            <div class="photo-placeholder">
+              <img src="assets/foto-raul.png" alt="Raúl Rodriguez" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;" />
+            </div>
+            <div class="photo-accent-border"></div>
+          </div>
+          <div class="about-contact-pills">
+            <a href="mailto:akahatapunto0@gmail.com" class="pill">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              Email
+            </a>
+            <a href="tel:+595981354700" class="pill">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.99 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.9 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              (0981) 354-700
+            </a>
+            <span class="pill">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              San Lorenzo, PY
+            </span>
+          </div>
+        </div>
+
+        <div class="about-text-col reveal-right">
+          <span class="section-label">Sobre mí</span>
+          <h2 class="section-title">Diseñador con visión<br /><span class="accent">multidisciplinaria.</span></h2>
+          <p class="about-bio">
+            Tengo 38 años y llevo 19 años de experiencia recorriendo diferentes áreas del diseño: desde la edición de video y postproducción, pasando por el diseño de páginas web y aplicaciones, hasta la creación de ambientes de realidad virtual e inmersiva.
+          </p>
+          <p class="about-bio">
+            Actualmente me desempeño como diseñador digital, creando publicaciones para redes sociales, videos institucionales y rediseños web. Me mueve la curiosidad constante: siempre aprendiendo nuevas herramientas y medios de comunicación.
+          </p>
+          <p class="about-bio">
+            Mi siguiente frontera: el desarrollo de interfaces y videojuegos. El diseño no tiene límites y yo tampoco.
+          </p>
+          <div class="about-values">
+            <div class="value-tag">Diseño Web</div>
+            <div class="value-tag">Realidad Virtual</div>
+            <div class="value-tag">Motion Graphics</div>
+            <div class="value-tag">3D & Modelado</div>
+            <div class="value-tag">Game Design</div>
+            <div class="value-tag">UI/UX</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- ROCKLETS ROBLOX BANNER -->
+  <!-- ═══════════════════════════════════════ -->
+  <section class="roblox-banner section">
+    <div class="container">
+      <div class="roblox-banner-inner reveal-up">
+        <div class="roblox-banner-img">
+          <img src="assets/rocklets-roblox.png" alt="Rocklets Roblox — Juego 3D en Roblox Studio" />
+        </div>
+        <div class="roblox-banner-content">
+          <span class="section-label">Proyecto Destacado</span>
+          <h2 class="roblox-banner-title">Rocklets<br /><span class="accent">Roblox</span></h2>
+          <p class="roblox-banner-desc">Diseño y desarrollo de un mundo interactivo en Roblox Studio para la marca Rocklets. Ambientación 3D, mecánicas de juego y experiencia inmersiva para los usuarios.</p>
+          <a href="roblox.html" class="btn-primary">Ver más →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- HABILIDADES -->
+  <!-- ═══════════════════════════════════════ -->
+  <section id="habilidades" class="skills section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Skills</span>
+        <h2 class="section-title">Herramientas &<br /><span class="accent">tecnologías.</span></h2>
+      </div>
+
+      <div class="skills-categories">
+        <div class="skill-category reveal-up">
+          <h3 class="skill-cat-title">Diseño Visual</h3>
+          <div class="skill-tags">
+            <span class="skill-tag featured">Photoshop</span>
+            <span class="skill-tag featured">Illustrator</span>
+            <span class="skill-tag">Figma</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up">
+          <h3 class="skill-cat-title">Video & Motion</h3>
+          <div class="skill-tags">
+            <span class="skill-tag featured">After Effects</span>
+            <span class="skill-tag featured">Premiere</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up">
+          <h3 class="skill-cat-title">3D & VR</h3>
+          <div class="skill-tags">
+            <span class="skill-tag featured">Blender</span>
+            <span class="skill-tag">Unity</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up">
+          <h3 class="skill-cat-title">Desarrollo & AI</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag featured">Claude AI</span>
+            <span class="skill-tag featured">Google AI Studio</span>
+            <span class="skill-tag">Cursor AI</span>
+            <span class="skill-tag">Roblox Studio</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills-bars reveal-up">
+        <div class="skill-bar-item">
+          <div class="skill-bar-header">
+            <span>Diseño Gráfico & Web</span>
+            <span class="skill-percent">95%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="95"></div>
+          </div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header">
+            <span>Motion Graphics & Video</span>
+            <span class="skill-percent">90%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="90"></div>
+          </div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header">
+            <span>3D & Realidad Virtual</span>
+            <span class="skill-percent">80%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="80"></div>
+          </div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header">
+            <span>UI/UX & Prototipado</span>
+            <span class="skill-percent">82%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="82"></div>
+          </div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header">
+            <span>Game Design</span>
+            <span class="skill-percent">70%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="70"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="languages-row reveal-up">
+        <div class="language-card">
+          <span class="lang-flag">🇪🇸</span>
+          <span class="lang-name">Español</span>
+          <span class="lang-level">Nativo</span>
+        </div>
+        <div class="language-card">
+          <span class="lang-flag">🇺🇸</span>
+          <span class="lang-name">Inglés</span>
+          <span class="lang-level">Avanzado</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- PROYECTOS -->
+  <!-- ═══════════════════════════════════════ -->
+  <section id="proyectos" class="projects section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Proyectos</span>
+        <h2 class="section-title">Trabajo<br /><span class="accent">seleccionado.</span></h2>
+        <a href="https://www.behance.net/raulr0driguez" target="_blank" rel="noopener" class="btn-ghost">Ver en Behance →</a>
+      </div>
+
+      <div class="projects-masonry">
+        <div class="project-card large reveal-up" data-category="Web Design">
+          <div class="project-img">
+            <div class="img-placeholder gradient-1">
+              <span class="project-icon">⬡</span>
+            </div>
+          </div>
+          <div class="project-overlay">
+            <span class="project-category">Web Design</span>
+            <h3 class="project-name">Diseño & Desarrollo Web</h3>
+            <p>Arquitectura, wireframes, diseño visual y lanzamiento de sitios.</p>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up" data-category="Motion">
+          <div class="project-img">
+            <div class="img-placeholder gradient-2">
+              <span class="project-icon">▶</span>
+            </div>
+          </div>
+          <div class="project-overlay">
+            <span class="project-category">Motion Graphics</span>
+            <h3 class="project-name">Demo Reel 2022</h3>
+            <p>Showreel de motion graphics y postproducción de video.</p>
+            <a href="https://www.youtube.com/watch?v=k9FIDe8xl_Y" target="_blank" rel="noopener" class="project-link">Ver video →</a>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up" data-category="3D">
+          <div class="project-img">
+            <div class="img-placeholder gradient-3">
+              <span class="project-icon">◈</span>
+            </div>
+          </div>
+          <div class="project-overlay">
+            <span class="project-category">3D & VR</span>
+            <h3 class="project-name">Ambientes 360°</h3>
+            <p>Diseño y modelado de ambientes para experiencias de realidad virtual inmersiva.</p>
+            <div class="project-links-row">
+              <a href="https://www.youtube.com/watch?v=xXNUyQRywOU" target="_blank" rel="noopener" class="project-link">Ver video 1 →</a>
+              <a href="https://www.youtube.com/watch?v=NVdaIrlNyR4" target="_blank" rel="noopener" class="project-link">Ver video 2 →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card tall reveal-up" data-category="Social">
+          <div class="project-img">
+            <div class="img-placeholder gradient-4">
+              <span class="project-icon">◉</span>
+            </div>
+          </div>
+          <div class="project-overlay">
+            <span class="project-category">Social Media</span>
+            <h3 class="project-name">Contenido Digital</h3>
+            <p>Diseño de publicaciones para redes sociales: imágenes y videos institucionales.</p>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up" data-category="Game">
+          <div class="project-img">
+            <div class="img-placeholder gradient-5">
+              <span class="project-icon">⬟</span>
+            </div>
+          </div>
+          <div class="project-overlay">
+            <span class="project-category">Game Design</span>
+            <h3 class="project-name">Juegos Interactivos</h3>
+            <p>Diseño de juegos para tablets, smart TV y smartphones con Unity y Roblox Studio.</p>
+          </div>
+        </div>
+
+        <div class="project-card large reveal-up" data-category="Branding">
+          <div class="project-img">
+            <div class="img-placeholder gradient-6">
+              <span class="project-icon">◇</span>
+            </div>
+          </div>
+          <div class="project-overlay">
+            <span class="project-category">Ilustración</span>
+            <h3 class="project-name">Materiales Institucionales</h3>
+            <p>Ilustración y edición de video para comunicación corporativa e institucional.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- EXPERIENCIA -->
+  <!-- ═══════════════════════════════════════ -->
+  <section id="experiencia" class="experience section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Trayectoria</span>
+        <h2 class="section-title">Experiencia &<br /><span class="accent">Educación.</span></h2>
+      </div>
+
+      <div class="timeline-grid">
+        <div class="timeline experience-col">
+          <h3 class="timeline-col-title">Experiencia</h3>
+
+          <div class="timeline-item reveal-left">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-period">2016 — Presente</span>
+              <h4 class="timeline-role">Diseñador Web Senior</h4>
+              <span class="timeline-company">Linco S.A</span>
+              <p class="timeline-desc">Diseño y desarrollo de páginas web, aplicaciones y proyectos multimedia. Alcance completo del proyecto: wireframes y arquitectura del sitio, diseño visual, desarrollo, prueba y lanzamiento.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-left">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-period">2016 — 2021</span>
+              <h4 class="timeline-role">Diseñador 3D y Editor de Videos 360°</h4>
+              <span class="timeline-company">Freelance · foqus arte digital</span>
+              <ul class="timeline-list">
+                <li>Edición y postproducción de videos 360°</li>
+                <li>Diseño de ambientes 3D, modelado y composición de los elementos</li>
+                <li>Guión y dirección de experiencias 360°</li>
+                <li>Diseño de juegos para tablets, smart TV y smartphones</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-left">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-period">Mayo — Diciembre 2022</span>
+              <h4 class="timeline-role">Diseñador Digital</h4>
+              <span class="timeline-company">Autentic Sign <span class="company-country">(Colombia)</span></span>
+              <ul class="timeline-list">
+                <li>Diseño de publicaciones para redes sociales: imágenes y videos animados</li>
+                <li>Materiales especiales para clientes de la plataforma</li>
+                <li>Diseño web en la plataforma Autentic Sign y su página web</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-left">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-period">2012 — 2016</span>
+              <h4 class="timeline-role">Ilustrador y Editor de Video</h4>
+              <span class="timeline-company">Freelance</span>
+              <p class="timeline-desc">Ilustración y edición de video para materiales institucionales.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-left">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-period">2008 — 2012</span>
+              <h4 class="timeline-role">Edición y Post Producción de Video</h4>
+              <span class="timeline-company">foqus arte digital</span>
+              <p class="timeline-desc">Pasantía y luego edición de comerciales, zócalos, coloreado de animatics, guión de comerciales y videoclips.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline education-col">
+          <h3 class="timeline-col-title">Educación</h3>
+
+          <div class="timeline-item reveal-right">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-period">2006 — 2012</span>
+              <h4 class="timeline-role">Ciencias de la Comunicación</h4>
+              <span class="timeline-company">Universidad Católica</span>
+              <p class="timeline-desc">Licenciatura con énfasis en publicidad.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-right">
+            <div class="timeline-marker accent-marker"></div>
+            <div class="timeline-content">
+              <h4 class="timeline-role">Formación continua</h4>
+              <p class="timeline-desc">Aprendizaje autodidacta constante en nuevas herramientas: Blender, Unity, Roblox Studio, Cursor AI, Figma y tendencias de diseño emergentes. Curso de Python en Penguin Academy.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- CONTACTO -->
+  <!-- ═══════════════════════════════════════ -->
+  <section id="contacto" class="contact section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <span class="section-label">Contacto</span>
+          <h2 class="section-title">¿Trabajamos<br /><span class="accent">juntos?</span></h2>
+          <p class="contact-desc">Estoy disponible para proyectos freelance, colaboraciones y oportunidades a tiempo completo. Siempre abierto a conversaciones interesantes.</p>
+
+          <div class="contact-links">
+            <a href="mailto:akahatapunto0@gmail.com" class="contact-link">
+              <div class="contact-link-icon">✉</div>
+              <div>
+                <span class="contact-link-label">Email</span>
+                <span class="contact-link-value">akahatapunto0@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:+595981354700" class="contact-link">
+              <div class="contact-link-icon">☎</div>
+              <div>
+                <span class="contact-link-label">Teléfono</span>
+                <span class="contact-link-value">(0981) 354-700</span>
+              </div>
+            </a>
+            <a href="https://www.behance.net/raulr0driguez" target="_blank" rel="noopener" class="contact-link">
+              <div class="contact-link-icon">⬡</div>
+              <div>
+                <span class="contact-link-label">Portfolio</span>
+                <span class="contact-link-value">Behance</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="social-links">
+            <a href="https://twitter.com/AKAHATApunto0" target="_blank" rel="noopener" class="social-link" aria-label="Twitter">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="https://www.youtube.com/user/akahatapuntocero" target="_blank" rel="noopener" class="social-link" aria-label="YouTube">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/raul-rodriguez" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-col reveal-right">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Nombre</label>
+              <input type="text" id="name" name="name" placeholder="Tu nombre" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="tu@email.com" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="subject">Asunto</label>
+              <input type="text" id="subject" name="subject" placeholder="¿De qué se trata?" />
+            </div>
+            <div class="form-group">
+              <label for="message">Mensaje</label>
+              <textarea id="message" name="message" placeholder="Cuéntame sobre tu proyecto..." rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full">
+              <span>Enviar mensaje</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <p class="form-note">O escríbeme directamente a <a href="mailto:akahatapunto0@gmail.com">akahatapunto0@gmail.com</a></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-logo">Raúl Rodriguez<span class="accent">.</span></span>
+        <span class="footer-copy">© 2026 · Diseñado & desarrollado por Raúl Rodriguez</span>
+        <a href="#inicio" class="footer-top" aria-label="Volver arriba">↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
